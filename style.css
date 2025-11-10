@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo de Pedro Silva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Pedro Silva</h1>
+    <p>Consultor SAP ABAP | Certificado</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Sobre mim</h2>
+      <p>Profissional especializado em SAP ABAP com experiência em integração de módulos e foco em inovação.</p>
+    </section>
+
+    <section>
+      <h2>Currículo</h2>
+      <p><a href="cv.pdf" target="_blank">📄 Ver meu CV em PDF</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Pedro Silva</p>
+  </footer>
+</body>
+</html>
